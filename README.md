@@ -1,14 +1,34 @@
 <div align="center">
 
-![403 Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,100:8b0000&height=210&section=header&text=⚠%20403%20FORBIDDEN&fontSize=58&fontColor=ff2e2e&animation=blinking&fontAlignY=40&desc=ACCESS%20DENIED%20·%200x403%20·%20403h&descSize=18&descColor=ff9999&descAlignY=62)
+<!-- ANIMATED GLOWING CYBER HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,50:3a0000,100:ff1e1e&height=230&section=header&text=403%20%E2%9A%A0%20FORBIDDEN&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=0x403%20%E2%94%82%20RESTRICTED%20SECURITY%20NODE&descSize=16&descColor=ff4d4d&descAlignY=65&stroke=ff1e1e&strokeWidth=2" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&duration=2200&pause=900&color=FF2E2E&center=true&vCenter=true&width=520&lines=%E2%9A%A0%EF%B8%8F+WARNING%3A+HTTP+403+FORBIDDEN;ACCESS+TO+THIS+NODE+IS+RESTRICTED;UNAUTHORIZED+REQUEST+LOGGED+%5B0x403%5D;RESERVED+HANDLE+%E2%80%94+403h)](https://github.com/403h)
+<br/>
 
-<br>
+<!-- MULTI-LINE ANIMATED TERMINAL CONSOLE -->
+<a href="https://github.com/403h">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=800&size=21&duration=2000&pause=750&color=FF1E1E&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=95&lines=%E2%9A%A0%EF%B8%8F+%5BHTTP+403%5D+ACCESS+DENIED+%E2%80%94+CLEARANCE+REQUIRED;%E2%96%B8+NODE%3A+0x403+%2F%2F+STATUS%3A+LOCKED+%2F%2F+TRACE%3A+ACTIVE" alt="403 Warning Console" />
+</a>
 
-![Alert](https://img.shields.io/badge/⚠_WARNING-403_FORBIDDEN-ff0000?style=for-the-badge&labelColor=1a0000)
-![Hex](https://img.shields.io/badge/HEX-0x403-ff4444?style=for-the-badge&labelColor=0d1117)
+<br/>
 
-![403 Footer](https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,100:1a0000&height=90&section=footer)
+<!-- SLEEK MONOCHROME + CRIMSON SPEC PILLS -->
+<p>
+  <img src="https://img.shields.io/badge/PROTOCOL-HTTP%2F3-0a0a0a?style=for-the-badge&logo=cloudflare&logoColor=ff1e1e&labelColor=0a0a0a&color=1f0505" />
+  <img src="https://img.shields.io/badge/CODE-403_FORBIDDEN-ff1e1e?style=for-the-badge&logo=hackthebox&logoColor=0a0a0a&labelColor=0a0a0a" />
+  <img src="https://img.shields.io/badge/REGISTER-0x403-0a0a0a?style=for-the-badge&logo=gnubash&logoColor=ff1e1e&labelColor=0a0a0a&color=1f0505" />
+</p>
 
-</div>
+<!-- ANIMATED LASER DIVIDER -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+<br/>
+
+<!-- MINIMALIST SYSTEM STATUS BLOCK -->
+```yaml
+SYSTEM_ALERT:
+  status: 403_FORBIDDEN
+  hex_address: 0x403
+  handle: "@403h"
+  firewall: ACTIVE
+  message: "⚠ Unauthorized access attempt logged. Nothing to see here."
