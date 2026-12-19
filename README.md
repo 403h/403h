@@ -1,22 +1,23 @@
 <div align="center">
 
-<!-- LAYER 1: INLINE 3D-STYLE SVG DATA-URI BANNER (NO EXTERNAL FILE NEEDED) -->
+<!-- ANIMATED 403 FORBIDDEN BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:070913,35:3a005c,70:ff0055,100:00f5d4&height=230&section=header&text=403%20%E2%9A%A0%20FORBIDDEN&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=0x403%20%E2%94%82%20403h%20%E2%94%82%20ACCESS%20RESTRICTED&descSize=16&descColor=fee440&descAlignY=66&stroke=00f5d4&strokeWidth=2" width="100%" alt="403 Forbidden" />
+
+<!-- ANIMATED TERMINAL CONSOLE -->
 <a href="https://github.com/403h">
-  <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 920 230'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff0055'/%3E%3Cstop offset='50%25' stop-color='%237b2cbf'/%3E%3Cstop offset='100%25' stop-color='%2300f5d4'/%3E%3C/linearGradient%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%23070913'/%3E%3Cstop offset='50%25' stop-color='%231a0b2e'/%3E%3Cstop offset='100%25' stop-color='%23061a24'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='4' y='4' width='912' height='222' rx='18' fill='url(%23bg)' stroke='url(%23g)' stroke-width='4'/%3E%3Cg font-family='monospace' font-weight='900' text-anchor='middle'%3E%3Ctext x='468' y='128' font-size='104' fill='%23ff0055' opacity='0.55'%3E403h%3C/text%3E%3Ctext x='454' y='122' font-size='104' fill='%2300f5d4' opacity='0.55'%3E403h%3C/text%3E%3Ctext x='460' y='125' font-size='104' fill='%23ffffff'%3E403h%3C/text%3E%3Ctext x='460' y='172' font-size='20' fill='%23fee440' letter-spacing='6'%3E%E2%9A%A0%20HTTP%20403%20%C2%B7%20FORBIDDEN%20%C2%B7%200x403%20%E2%9A%A0%3C/text%3E%3C/g%3E%3C/svg%3E" width="100%" alt="403h Forbidden" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=800&size=20&duration=1800&pause=650&color=FF0055&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=80&lines=%E2%9A%A0+%5BHTTP+403%5D+ACCESS+DENIED+%E2%80%94+CLEARANCE+REQUIRED;%E2%96%B8+REGISTER%3A+0x403h+%7C+POLICY%3A+DENY_ALL+%7C+STATUS%3A+ARMED" alt="403 Warning Console" />
 </a>
 
-<!-- LAYER 2: ANIMATED CONSOLE STREAM -->
-<a href="https://github.com/403h">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=800&size=19&duration=1800&pause=600&color=FF2A55&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=78&lines=%E2%9A%A0+%5B403+FORBIDDEN%5D+TOKEN+REJECTED+%E2%80%94+RING0+LOCKED;%E2%96%B8+TRACE%3A+0x403+%7C+POLICY%3A+DENY_ALL+%7C+STATUS%3A+ARMED" alt="Console" />
-</a>
-
-<!-- LAYER 3: NEON TELEMETRY STRIP -->
+<!-- NEON BADGE STRIP -->
 <p>
-  <img src="https://img.shields.io/badge/HTTP-403_FORBIDDEN-ff0055?style=for-the-badge&labelColor=090b14" />
-  <img src="https://img.shields.io/badge/HEX-0x403-00f5d4?style=for-the-badge&labelColor=090b14" />
-  <img src="https://img.shields.io/badge/AUTH-DENIED-fee440?style=for-the-badge&labelColor=090b14" />
-  <img src="https://img.shields.io/badge/HANDLE-%40403h-9d4edd?style=for-the-badge&labelColor=090b14" />
+  <img src="https://img.shields.io/badge/HTTP-403_FORBIDDEN-ff0055?style=for-the-badge&labelColor=090b14" alt="HTTP 403" />
+  <img src="https://img.shields.io/badge/HEX-0x403-00f5d4?style=for-the-badge&labelColor=090b14" alt="0x403" />
+  <img src="https://img.shields.io/badge/AUTH-DENIED-fee440?style=for-the-badge&labelColor=090b14" alt="Auth Denied" />
+  <img src="https://img.shields.io/badge/HANDLE-%40403h-9d4edd?style=for-the-badge&labelColor=090b14" alt="@403h" />
 </p>
+
+<!-- ANIMATED LASER DIVIDER -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 </div>
 
