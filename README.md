@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**403h/403h** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# `0x403` · `403h`
 
-Here are some ideas to get you started:
+**HTTP 403 Forbidden** — *Access restricted. Reserved handle.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Status](https://img.shields.io/badge/STATUS-403_FORBIDDEN-000000?style=for-the-badge)
+![Hex](https://img.shields.io/badge/HEX-0x403-181717?style=for-the-badge)
+
+---
+
+### Looking for my main work?
+
+[![Main Profile](https://img.shields.io/badge/Go_to_Main_GitHub-@YOUR_MAIN_USERNAME-blue?style=for-the-badge&logo=github)](https://github.com/YOUR_MAIN_USERNAME)
+
+</div>
